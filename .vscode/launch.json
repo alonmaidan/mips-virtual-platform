@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "mipsvp (CodeLLDB)",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/mipsvp",
+      "args": ["tests/programs/02_sum_loop.hex", "--trace", "--regs"],
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

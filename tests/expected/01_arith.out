@@ -1,0 +1,11 @@
+halted at PC=0x00000034 after 14 instructions
+$v0   = 0x0000000a (10)
+$t0   = 0x00000005 (5)
+$t1   = 0xfffffffd (-3)
+$t2   = 0x00000002 (2)
+$t3   = 0xfffffff8 (-8)
+$t4   = 0x00000005 (5)
+$t5   = 0xfffffffd (-3)
+$t6   = 0x00000001 (1)
+$s0   = 0x1234abcd (305441741)
+$s1   = 0x0000ff00 (65280)
